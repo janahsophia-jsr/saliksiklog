@@ -1,6 +1,6 @@
 # SaliksikLog: Faculty Research Output
 
-**Developer:** Janah Sophia Rosario (BSIT-3A) · **Users:** Research director, Faculty
+**Developer:** Janah Sophia Rosario (BSIT-3A) · **Users:** Research director, Faculty  
 **Final pull request deadline:** Friday, December 4
 
 ---
@@ -23,7 +23,7 @@ To develop a tracker where faculty record their research output throughout the y
 - Key feature: output count per department per year, split by type (journal, conference, book chapter)
 - Search or filter on the main list, with pagination once records pass 20
 
-**Main CRUD resources (minimum):** Faculty, Publications, Presentations
+**Main CRUD resources (minimum):** Faculty, Publications, Presentations  
 **Key feature beyond CRUD:** Output count per department per year, split by type (journal, conference, book chapter)
 
 ## Who can do what
