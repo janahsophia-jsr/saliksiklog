@@ -63,14 +63,12 @@ CREATE TABLE presentations (
 --   director@lcc.edu.ph / director@123
 --   faculty1@lcc.edu.ph / faculty@123
 --   faculty2@lcc.edu.ph / faculty@123
--- (Regenerate hashes after import if you want fresh ones:
---  php -r "echo password_hash('faculty@123', PASSWORD_DEFAULT);")
 -- ============================================================
 
 INSERT INTO users (email, password_hash, role, department) VALUES
-('director@lcc.edu.ph', '$2y$10$e0NRVQ8oYQ0m6n7T3r9u0eQ9m1wJ2kL3nO4pQ5rS6tU7vW8xY9zA0', 'research_director', 'Research Office'),
-('faculty1@lcc.edu.ph', '$2y$10$e0NRVQ8oYQ0m6n7T3r9u0eQ9m1wJ2kL3nO4pQ5rS6tU7vW8xY9zA0', 'faculty', 'Computer Studies'),
-('faculty2@lcc.edu.ph', '$2y$10$e0NRVQ8oYQ0m6n7T3r9u0eQ9m1wJ2kL3nO4pQ5rS6tU7vW8xY9zA0', 'faculty', 'Engineering');
+('director@lcc.edu.ph', '$2y$10$FkPJ.c/wJA7sFl8h3IfPRebqoCjiyuIlKUkPLN.c/Mt.oZcP.19Ei', 'research_director', 'Research Office'),
+('faculty1@lcc.edu.ph', '$2y$10$SllELd8HII7AzfoGud5WKOiRaK31/p0JNXNEsNGh/uBl3DApMqCVe', 'faculty', 'Computer Studies'),
+('faculty2@lcc.edu.ph', '$2y$10$SllELd8HII7AzfoGud5WKOiRaK31/p0JNXNEsNGh/uBl3DApMqCVe', 'faculty', 'Engineering');
 
 INSERT INTO faculty_profiles (user_id, first_name, last_name, rank_or_title, contact_number) VALUES
 (2, 'Janah Sophia', 'Rosario', 'Instructor I', '09171234567'),

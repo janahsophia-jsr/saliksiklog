@@ -1,10 +1,16 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { BrowserRouter } from 'react-router-dom'
+import { AuthProvider } from './auth.jsx' // <-- Ensure this is imported
 import App from './App.jsx'
-import './App.css'
+import './style.css'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <BrowserRouter>
+      <AuthProvider>  {/* <-- Ensure this wraps App */}
+        <App />
+      </AuthProvider>
+    </BrowserRouter>
   </StrictMode>
 )
